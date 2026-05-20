@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gabicertijo // Terminal Matrix</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+
+    <main class="stage">
+      <section class="terminal" aria-label="Terminal interactiva">
+        <header class="terminal__header">
+          <span class="terminal__dot"></span>
+          <span class="terminal__title">ACCESO RESTRINGIDO / CONSOLA CIPHER</span>
+          <span class="terminal__dot"></span>
+        </header>
+
+        <div class="terminal__body">
+          <div id="log" class="terminal__log" aria-live="polite" aria-atomic="false"></div>
+
+          <form id="input-form" class="terminal__input-row" autocomplete="off">
+            <label class="sr-only" for="answer-input">Respuesta</label>
+            <span class="prompt">&gt;</span>
+            <input
+              id="answer-input"
+              class="terminal__input"
+              type="text"
+              spellcheck="false"
+              autocapitalize="off"
+              autocomplete="off"
+              autofocus
+            />
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
